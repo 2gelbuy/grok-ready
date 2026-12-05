@@ -1,2 +1,35 @@
-grok 1.0.92
-Error: install failed: no plugins found in the source (no plugin.json or convention components)
+# grok plugin install Egonex-AI/Understand-Anything (root):
+grok 1.0.104
+Plugin manifest is valid.
+  name: understand-anything
+  version: 2.9.8
+  description: AI-powered codebase understanding — analyze, visualize, and explain any project
+  components: 0 skill dir(s), 0 command dir(s), 0 agent dir(s)
+FAIL    understand-anything-plugin/skills/understand/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
+FAIL    understand-anything-plugin/skills/understand-chat/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
+FAIL    understand-anything-plugin/skills/understand-dashboard/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
+FAIL    understand-anything-plugin/skills/understand-diff/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
+FAIL    understand-anything-plugin/skills/understand-domain/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
+FAIL    understand-anything-plugin/skills/understand-explain/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
+FAIL    understand-anything-plugin/skills/understand-figma/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
+FAIL    understand-anything-plugin/skills/understand-knowledge/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
+FAIL    understand-anything-plugin/skills/understand-onboard/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
+0/9 skills discovered with their own description by grok 1.0.104
+
+# grok plugin install Egonex-AI/Understand-Anything#understand-anything-plugin:
+grok 1.0.104
+Plugin manifest is valid.
+  name: understand-anything
+  version: 2.9.8
+  description: AI-powered codebase understanding — analyze, visualize, and explain any project
+  components: 1 skill dir(s), 0 command dir(s), 1 agent dir(s), hooks
+ok      skills/understand/SKILL.md -> understand
+ok      skills/understand-chat/SKILL.md -> understand-chat
+ok      skills/understand-dashboard/SKILL.md -> understand-dashboard
+ok      skills/understand-diff/SKILL.md -> understand-diff
+ok      skills/understand-domain/SKILL.md -> understand-domain
+ok      skills/understand-explain/SKILL.md -> understand-explain
+ok      skills/understand-figma/SKILL.md -> understand-figma
+ok      skills/understand-knowledge/SKILL.md -> understand-knowledge
+ok      skills/understand-onboard/SKILL.md -> understand-onboard
+9/9 skills discovered with their own description by grok 1.0.104

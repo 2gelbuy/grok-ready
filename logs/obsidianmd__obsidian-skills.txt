@@ -1,10 +1,10 @@
 # grok plugin install obsidianmd/obsidian-skills (root):
-grok 1.0.92
+grok 1.0.104
 No plugin.json found. Grok discovers skills, agents, and hooks automatically from standard directories. A manifest is only needed for custom paths or metadata.
 Error: install failed: no plugins found in the source (no plugin.json or convention components)
 
 # grok plugin install obsidianmd/obsidian-skills#plugins/obsidian:
-grok 1.0.92
+grok 1.0.104
 Plugin manifest is valid.
   name: obsidian
   version: 1.2.3
@@ -17,4 +17,4 @@ ok      skills/obsidian-bases/SKILL.md -> obsidian-bases
 ok      skills/obsidian-cli/SKILL.md -> obsidian-cli
 ok      skills/obsidian-headless/SKILL.md -> obsidian-headless
 ok      skills/obsidian-markdown/SKILL.md -> obsidian-markdown
-7/7 skills discovered with their own description by grok 1.0.92
+7/7 skills discovered with their own description by grok 1.0.104

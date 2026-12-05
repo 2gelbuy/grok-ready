@@ -1,4 +1,4 @@
-grok 1.0.92
+grok 1.0.104
 Plugin manifest is valid.
   name: superpowers
   version: 7.0.2
@@ -19,4 +19,4 @@ ok      skills/using-superpowers/SKILL.md -> using-superpowers
 ok      skills/verification-before-completion/SKILL.md -> verification-before-completion
 ok      skills/writing-plans/SKILL.md -> writing-plans
 ok      skills/writing-skills/SKILL.md -> writing-skills
-15/15 skills discovered with their own description by grok 1.0.92
+15/15 skills discovered with their own description by grok 1.0.104

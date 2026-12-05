@@ -1,2 +1,2 @@
-grok 1.0.92
+grok 1.0.104
 FAIL    no SKILL.md outside hidden, template and test folders

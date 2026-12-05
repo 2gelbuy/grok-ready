@@ -1,4 +1,4 @@
-grok 1.0.92
+grok 1.0.104
 Plugin manifest is valid.
   name: marketing-skills
   version: 2.14.31
@@ -57,4 +57,4 @@ ok      skills/site-architecture/SKILL.md -> site-architecture
 ok      skills/sms/SKILL.md -> sms
 ok      skills/social/SKILL.md -> social
 ok      skills/video/SKILL.md -> video
-53/53 skills discovered with their own description by grok 1.0.92
+53/53 skills discovered with their own description by grok 1.0.104

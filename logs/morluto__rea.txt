@@ -1,4 +1,4 @@
-grok 1.0.92
+grok 1.0.104
 Plugin manifest is valid.
   name: rea
   version: 7.0.0

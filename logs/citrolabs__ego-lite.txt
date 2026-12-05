@@ -1,17 +1,17 @@
 # grok plugin install citrolabs/ego-lite (root):
-grok 1.0.92
+grok 1.0.104
 No plugin.json found. Grok discovers skills, agents, and hooks automatically from standard directories. A manifest is only needed for custom paths or metadata.
 skip    1 SKILL.md in hidden, template or test folders
 ok      skills/ego-browser/SKILL.md -> ego-browser
 FAIL    package/ego-browser/skill-body/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
-1/2 skills discovered with their own description by grok 1.0.92
+1/2 skills discovered with their own description by grok 1.0.104
 
 # grok plugin install citrolabs/ego-lite#plugins/ego:
-grok 1.0.92
+grok 1.0.104
 Plugin manifest is valid.
   name: ego
   version: 2.2.1
   description: Browser automation with the ego-browser Skill
   components: 1 skill dir(s), 0 command dir(s), 0 agent dir(s)
 ok      skills/ego-browser/SKILL.md -> ego-browser
-1/1 skills discovered with their own description by grok 1.0.92
+1/1 skills discovered with their own description by grok 1.0.104

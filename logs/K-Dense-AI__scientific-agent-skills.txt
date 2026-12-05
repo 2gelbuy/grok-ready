@@ -1,4 +1,4 @@
-grok 1.0.92
+grok 1.0.104
 ok      skills/13c-metabolic-flux/SKILL.md -> 13c-metabolic-flux
 ok      skills/adaptyv/SKILL.md -> adaptyv
 ok      skills/aeon/SKILL.md -> aeon
@@ -176,4 +176,4 @@ ok      skills/venue-templates/SKILL.md -> venue-templates
 ok      skills/waypoint-bio/SKILL.md -> waypoint-bio
 ok      skills/what-if-oracle/SKILL.md -> what-if-oracle
 ok      skills/zarr-python/SKILL.md -> zarr-python
-177/177 skills discovered with their own description by grok 1.0.92
+177/177 skills discovered with their own description by grok 1.0.104

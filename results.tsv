@@ -2,7 +2,7 @@ morluto/rea	error	0	0	FAIL    no SKILL.md outside hidden, template and test fold
 obra/superpowers	pass	15	15	
 DietrichGebert/ponytail	pass	6	6	
 anthropics/skills	marketplace	0	0	marketplace with 5 plugins
-Graphify-Labs/graphify	not_found	0	1	FAIL    graphify: same skill name in graphify/SKILL.md, skills/graphify/SKILL.md; Grok loads both and /graphify is ambig
+Graphify-Labs/graphify	pass	1	1	
 garrytan/gstack	not_found	0	70	FAIL    autoplan/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
 Leonxlnx/taste-skill	pass	1	1	
 addyosmani/agent-skills	pass	26	26	
@@ -10,8 +10,8 @@ pbakaus/impeccable	pass	1	1
 thedotmack/claude-mem	partial	4	34	FAIL    plugin/skills/babysit/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
 tt-a1i/archify	partial	4	6	FAIL    archify/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
 heygen-com/hyperframes	partial	9	16	FAIL    registry/blocks/canopy-part-title/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
-Egonex-AI/Understand-Anything	no_install	0	0	install failed: no plugins found in the source (no plugin.json or convention components)
-career-ops-hq/career-ops	partial	1	5	FAIL    plugins/apify/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
+Egonex-AI/Understand-Anything	subdir	9	9	installs with Egonex-AI/Understand-Anything#understand-anything-plugin; the root install ignores marketplace.json
+career-ops-hq/career-ops	pass	1	1	
 mvanhorn/last30days-skill	pass	1	1	
 cathrynlavery/diagram-design	pass	1	1	
 blader/humanizer	pass	1	1	

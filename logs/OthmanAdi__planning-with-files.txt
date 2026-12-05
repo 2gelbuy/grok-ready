@@ -1,4 +1,4 @@
-grok 1.0.92
+grok 1.0.104
 Plugin manifest is valid.
   name: planning-with-files
   version: 3.29.5
@@ -11,4 +11,4 @@ ok      skills/i18n/planning-with-files-de/SKILL.md -> planning-with-files-de
 ok      skills/i18n/planning-with-files-es/SKILL.md -> planning-with-files-es
 ok      skills/i18n/planning-with-files-zh/SKILL.md -> planning-with-files-zh
 ok      skills/i18n/planning-with-files-zht/SKILL.md -> planning-with-files-zht
-6/6 skills discovered with their own description by grok 1.0.92
+6/6 skills discovered with their own description by grok 1.0.104

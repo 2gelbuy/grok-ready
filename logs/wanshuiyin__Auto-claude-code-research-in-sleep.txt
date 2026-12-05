@@ -1,4 +1,4 @@
-grok 1.0.92
+grok 1.0.104
 Plugin manifest is valid.
   name: aris
   description: ARIS research workflow as a Claude Code plugin: literature review, idea discovery, experiments, paper writing, rebuttal, slides — with a cross-model Codex reviewer. Run /aris:setup once after installing.
@@ -90,4 +90,4 @@ ok      skills/skills-codex/vast-gpu/SKILL.md -> vast-gpu
 ok      skills/skills-codex/web-debug-search/SKILL.md -> web-debug-search
 ok      skills/skills-codex/wiki-enrich/SKILL.md -> wiki-enrich
 ok      skills/skills-codex/writing-systems-papers/SKILL.md -> writing-systems-papers
-87/87 skills discovered with their own description by grok 1.0.92
+87/87 skills discovered with their own description by grok 1.0.104

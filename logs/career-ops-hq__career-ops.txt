@@ -1,4 +1,4 @@
-grok 1.0.92
+grok 1.0.104
 Plugin manifest is valid.
   name: career-ops
   version: 1.41.0
@@ -6,8 +6,4 @@ Plugin manifest is valid.
   components: 1 skill dir(s), 0 command dir(s), 0 agent dir(s), hooks
 skip    6 SKILL.md in hidden, template or test folders
 ok      .agents/skills/career-ops/SKILL.md -> career-ops
-FAIL    plugins/apify/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
-FAIL    plugins/gmail/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
-FAIL    plugins/notion/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
-FAIL    plugins/h1b-sponsor/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
-1/5 skills discovered with their own description by grok 1.0.92
+1/1 skills discovered with their own description by grok 1.0.104

@@ -1,4 +1,4 @@
-grok 1.0.92
+grok 1.0.104
 No plugin.json found. Grok discovers skills, agents, and hooks automatically from standard directories. A manifest is only needed for custom paths or metadata.
 skip    2 SKILL.md in hidden, template or test folders
 FAIL    autoplan/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
@@ -71,4 +71,4 @@ FAIL    test-audit/SKILL.md: not discovered by Grok Build (check the frontmatter
 FAIL    ubicloud/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
 FAIL    unfreeze/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
 FAIL    write-skill/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
-0/70 skills discovered with their own description by grok 1.0.92
+0/70 skills discovered with their own description by grok 1.0.104

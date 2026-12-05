@@ -1,4 +1,4 @@
-grok 1.0.92
+grok 1.0.104
 Plugin manifest is valid.
   name: claude-bughunter
   version: 2.1.0
@@ -89,4 +89,4 @@ ok      skills/triage-validation/SKILL.md -> triage-validation
 ok      skills/vmware-vcenter-attack/SKILL.md -> vmware-vcenter-attack
 ok      skills/web2-recon/SKILL.md -> web2-recon
 ok      skills/web3-audit/SKILL.md -> web3-audit
-85/85 skills discovered with their own description by grok 1.0.92
+85/85 skills discovered with their own description by grok 1.0.104

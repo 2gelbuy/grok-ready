@@ -1,4 +1,4 @@
-grok 1.0.92
+grok 1.0.104
 ok      skills/gws-admin-reports/SKILL.md -> gws-admin-reports
 ok      skills/gws-calendar/SKILL.md -> gws-calendar
 ok      skills/gws-calendar-agenda/SKILL.md -> gws-calendar-agenda
@@ -94,4 +94,4 @@ ok      skills/recipe-share-event-materials/SKILL.md -> recipe-share-event-mater
 ok      skills/recipe-share-folder-with-team/SKILL.md -> recipe-share-folder-with-team
 ok      skills/recipe-sync-contacts-to-sheet/SKILL.md -> recipe-sync-contacts-to-sheet
 ok      skills/recipe-watch-drive-changes/SKILL.md -> recipe-watch-drive-changes
-95/95 skills discovered with their own description by grok 1.0.92
+95/95 skills discovered with their own description by grok 1.0.104

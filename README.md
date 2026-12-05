@@ -6,11 +6,10 @@ Do the most-starred agent skill repos install in [Grok Build](https://github.com
 
 Every week a GitHub Action runs `grok plugin install <repo> --trust` on each repo below in a clean Grok Build, then checks with `grok inspect` that every `SKILL.md` was picked up with its own description. The check is [grok-skills-check](https://github.com/2gelbuy/grok-skills-check): no model calls, no account, no cost.
 
-**Last scan 2026-12-05, Grok Build 1.0.92: 22 of 44 repos install cleanly, 2 only from a subfolder, 20 do not.**
+**Last scan 2026-12-05, Grok Build 1.0.104: 24 of 44 repos install cleanly, 3 only from a subfolder, 17 do not.**
 
 | Repo | Stars | Grok Build | Skills found | Note |
 |---|---:|---|---:|---|
-| [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | 95.5k | [❌ does not install](logs/Egonex-AI__Understand-Anything.txt) | – | install failed: no plugins found in the source (no plugin.json or convention components) |
 | [alchaincyf/nuwa-skill](https://github.com/alchaincyf/nuwa-skill) | 39.8k | [❌ does not install](logs/alchaincyf__nuwa-skill.txt) | – | install failed: no plugins found in the source (no plugin.json or convention components) |
 | [virgiliojr94/book-to-skill](https://github.com/virgiliojr94/book-to-skill) | 39.8k | [❌ does not install](logs/virgiliojr94__book-to-skill.txt) | – | install failed: no plugins found in the source (no plugin.json or convention components) |
 | [alchaincyf/huashu-design](https://github.com/alchaincyf/huashu-design) | 31.7k | [❌ does not install](logs/alchaincyf__huashu-design.txt) | – | install failed: no plugins found in the source (no plugin.json or convention components) |
@@ -20,7 +19,6 @@ Every week a GitHub Action runs `grok plugin install <repo> --trust` on each rep
 | [microsoft/SkillOpt](https://github.com/microsoft/SkillOpt) | 19.6k | [❌ does not install](logs/microsoft__SkillOpt.txt) | – | install failed: no plugins found in the source (no plugin.json or convention components) |
 | [janestreet/agent_skills](https://github.com/janestreet/agent_skills) | 16.5k | [❌ does not install](logs/janestreet__agent_skills.txt) | – | install failed: no plugins found in the source (no plugin.json or convention components) |
 | [benjitaylor/skills](https://github.com/benjitaylor/skills) | 4.5k | [❌ does not install](logs/benjitaylor__skills.txt) | – | install failed: no plugins found in the source (no plugin.json or convention components) |
-| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 157.4k | [❌ installs, no skills found](logs/Graphify-Labs__graphify.txt) | 0/1 | graphify: same skill name in graphify/SKILL.md, skills/graphify/SKILL.md; Grok loads both and /graphify is ambig |
 | [garrytan/gstack](https://github.com/garrytan/gstack) | 142.6k | [❌ installs, no skills found](logs/garrytan__gstack.txt) | 0/70 | autoplan/SKILL.md: not discovered by Grok Build (check the frontmatter YAML) |
 | [wheresryan22/anatomy](https://github.com/wheresryan22/anatomy) | 30.5k | [❌ installs, no skills found](logs/wheresryan22__anatomy.txt) | 0/1 | SKILL.md: not discovered by Grok Build (check the frontmatter YAML) |
 | [Vincentwei1021/video-shotcraft](https://github.com/Vincentwei1021/video-shotcraft) | 25.1k | [❌ installs, no skills found](logs/Vincentwei1021__video-shotcraft.txt) | 0/1 | SKILL.md: not discovered by Grok Build (check the frontmatter YAML) |
@@ -28,15 +26,17 @@ Every week a GitHub Action runs `grok plugin install <repo> --trust` on each rep
 | [thedotmack/claude-mem](https://github.com/thedotmack/claude-mem) | 121.8k | [⚠️ some skills missing](logs/thedotmack__claude-mem.txt) | 4/34 | plugin/skills/babysit/SKILL.md: not discovered by Grok Build (check the frontmatter YAML) |
 | [tt-a1i/archify](https://github.com/tt-a1i/archify) | 103.6k | [⚠️ some skills missing](logs/tt-a1i__archify.txt) | 4/6 | archify/SKILL.md: not discovered by Grok Build (check the frontmatter YAML) |
 | [heygen-com/hyperframes](https://github.com/heygen-com/hyperframes) | 96.2k | [⚠️ some skills missing](logs/heygen-com__hyperframes.txt) | 9/16 | registry/blocks/canopy-part-title/SKILL.md: not discovered by Grok Build (check the frontmatter YAML) |
-| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 86.6k | [⚠️ some skills missing](logs/career-ops-hq__career-ops.txt) | 1/5 | plugins/apify/SKILL.md: not discovered by Grok Build (check the frontmatter YAML) |
 | [google/elephant-goldfish-model](https://github.com/google/elephant-goldfish-model) | 25.2k | [⚠️ some skills missing](logs/google__elephant-goldfish-model.txt) | 8/9 | openai/skills/egm-in-chat/SKILL.md: not discovered by Grok Build (check the frontmatter YAML) |
+| [Egonex-AI/Understand-Anything](https://github.com/Egonex-AI/Understand-Anything) | 95.5k | [↪️ installs from subfolder only](logs/Egonex-AI__Understand-Anything.txt) | 9/9 | installs with Egonex-AI/Understand-Anything#understand-anything-plugin; the root install ignores marketplace.json |
 | [obsidianmd/obsidian-skills](https://github.com/obsidianmd/obsidian-skills) | 56.4k | [↪️ installs from subfolder only](logs/obsidianmd__obsidian-skills.txt) | 7/7 | installs with obsidianmd/obsidian-skills#plugins/obsidian; the root install ignores marketplace.json |
 | [citrolabs/ego-lite](https://github.com/citrolabs/ego-lite) | 26.4k | [↪️ installs from subfolder only](logs/citrolabs__ego-lite.txt) | 1/1 | installs with citrolabs/ego-lite#plugins/ego; the root install ignores marketplace.json |
 | [obra/superpowers](https://github.com/obra/superpowers) | 333.2k | [✅ installs](logs/obra__superpowers.txt) | 15/15 |  |
 | [DietrichGebert/ponytail](https://github.com/DietrichGebert/ponytail) | 205.3k | [✅ installs](logs/DietrichGebert__ponytail.txt) | 6/6 |  |
+| [Graphify-Labs/graphify](https://github.com/Graphify-Labs/graphify) | 157.4k | [✅ installs](logs/Graphify-Labs__graphify.txt) | 1/1 |  |
 | [Leonxlnx/taste-skill](https://github.com/Leonxlnx/taste-skill) | 125.9k | [✅ installs](logs/Leonxlnx__taste-skill.txt) | 1/1 |  |
 | [addyosmani/agent-skills](https://github.com/addyosmani/agent-skills) | 122.8k | [✅ installs](logs/addyosmani__agent-skills.txt) | 26/26 |  |
 | [pbakaus/impeccable](https://github.com/pbakaus/impeccable) | 122.4k | [✅ installs](logs/pbakaus__impeccable.txt) | 1/1 |  |
+| [career-ops-hq/career-ops](https://github.com/career-ops-hq/career-ops) | 86.6k | [✅ installs](logs/career-ops-hq__career-ops.txt) | 1/1 |  |
 | [mvanhorn/last30days-skill](https://github.com/mvanhorn/last30days-skill) | 81.0k | [✅ installs](logs/mvanhorn__last30days-skill.txt) | 1/1 |  |
 | [cathrynlavery/diagram-design](https://github.com/cathrynlavery/diagram-design) | 79.5k | [✅ installs](logs/cathrynlavery__diagram-design.txt) | 1/1 |  |
 | [blader/humanizer](https://github.com/blader/humanizer) | 77.3k | [✅ installs](logs/blader__humanizer.txt) | 1/1 |  |
