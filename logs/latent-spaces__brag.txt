@@ -1,0 +1,9 @@
+grok 1.0.92
+Plugin manifest is valid.
+  name: brag
+  version: 0.6.0
+  description: Turn the current project into a short, polished, shareable launch video. Ships /brag (Hyperframes) and /brag-slim.
+  components: 1 skill dir(s), 0 command dir(s), 0 agent dir(s)
+ok      skills/brag/SKILL.md -> brag
+ok      skills/brag-slim/SKILL.md -> brag-slim
+2/2 skills discovered with their own description by grok 1.0.92

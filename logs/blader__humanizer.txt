@@ -1,0 +1,8 @@
+grok 1.0.92
+Plugin manifest is valid.
+  name: humanizer
+  version: 4.0.0
+  description: Rewrite AI-sounding text so it reads like the writer without changing what it says.
+  components: 1 skill dir(s), 0 command dir(s), 1 agent dir(s)
+ok      SKILL.md -> humanizer
+1/1 skills discovered with their own description by grok 1.0.92

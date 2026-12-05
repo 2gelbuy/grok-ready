@@ -1,0 +1,16 @@
+grok 1.0.92
+Plugin manifest is valid.
+  name: egm
+  version: 0.2.0
+  description: Develop ideas with context and review documents with fresh eyes.
+  components: 1 skill dir(s), 0 command dir(s), 1 agent dir(s)
+ok      skills/egm-bootstrap/SKILL.md -> egm-bootstrap
+ok      skills/egm-brainstorm/SKILL.md -> egm-brainstorm
+ok      skills/egm-draft/SKILL.md -> egm-draft
+ok      skills/egm-drift-report/SKILL.md -> egm-drift-report
+FAIL    openai/skills/egm-in-chat/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
+ok      skills/egm-lite/SKILL.md -> egm-lite
+ok      skills/egm-resolve/SKILL.md -> egm-resolve
+ok      skills/egm-review/SKILL.md -> egm-review
+ok      skills/egm-review-loop/SKILL.md -> egm-review-loop
+8/9 skills discovered with their own description by grok 1.0.92

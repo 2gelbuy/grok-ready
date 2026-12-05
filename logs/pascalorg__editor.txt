@@ -1,0 +1,11 @@
+grok 1.0.92
+Plugin manifest is valid.
+  name: pascal-agent-skills
+  version: 0.1.12
+  description: Model buildings in 3D with Pascal through MCP: turn a floor plan into an editable model, explore a renovation change, validate and save it, and share a 3D editor link.
+  components: 1 skill dir(s), 0 command dir(s), 0 agent dir(s)
+skip    2 SKILL.md in hidden, template or test folders
+ok      skills/architect/SKILL.md -> architect
+ok      skills/furniture-fit/SKILL.md -> furniture-fit
+ok      skills/pascal-3d/SKILL.md -> pascal-3d
+3/3 skills discovered with their own description by grok 1.0.92

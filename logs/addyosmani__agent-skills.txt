@@ -1,0 +1,33 @@
+grok 1.0.92
+Plugin manifest is valid.
+  name: agent-skills
+  version: 0.6.19
+  description: Production-grade engineering skills for AI coding agents covering the full software development lifecycle from spec to ship.
+  components: 1 skill dir(s), 1 command dir(s), 1 agent dir(s)
+ok      skills/accessibility-engineering/SKILL.md -> accessibility-engineering
+ok      skills/api-and-interface-design/SKILL.md -> api-and-interface-design
+ok      skills/browser-testing-with-devtools/SKILL.md -> browser-testing-with-devtools
+ok      skills/ci-cd-and-automation/SKILL.md -> ci-cd-and-automation
+ok      skills/code-review-and-quality/SKILL.md -> code-review-and-quality
+ok      skills/code-simplification/SKILL.md -> code-simplification
+ok      skills/constraint-driven-development/SKILL.md -> constraint-driven-development
+ok      skills/context-engineering/SKILL.md -> context-engineering
+ok      skills/debugging-and-error-recovery/SKILL.md -> debugging-and-error-recovery
+ok      skills/deprecation-and-migration/SKILL.md -> deprecation-and-migration
+ok      skills/documentation-and-adrs/SKILL.md -> documentation-and-adrs
+ok      skills/doubt-driven-development/SKILL.md -> doubt-driven-development
+ok      skills/frontend-ui-engineering/SKILL.md -> frontend-ui-engineering
+ok      skills/git-workflow-and-versioning/SKILL.md -> git-workflow-and-versioning
+ok      skills/idea-refine/SKILL.md -> idea-refine
+ok      skills/incremental-implementation/SKILL.md -> incremental-implementation
+ok      skills/interview-me/SKILL.md -> interview-me
+ok      skills/observability-and-instrumentation/SKILL.md -> observability-and-instrumentation
+ok      skills/performance-optimization/SKILL.md -> performance-optimization
+ok      skills/planning-and-task-breakdown/SKILL.md -> planning-and-task-breakdown
+ok      skills/security-and-hardening/SKILL.md -> security-and-hardening
+ok      skills/shipping-and-launch/SKILL.md -> shipping-and-launch
+ok      skills/source-driven-development/SKILL.md -> source-driven-development
+ok      skills/spec-driven-development/SKILL.md -> spec-driven-development
+ok      skills/test-driven-development/SKILL.md -> test-driven-development
+ok      skills/using-agent-skills/SKILL.md -> using-agent-skills
+26/26 skills discovered with their own description by grok 1.0.92

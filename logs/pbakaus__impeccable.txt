@@ -1,0 +1,9 @@
+grok 1.0.92
+Plugin manifest is valid.
+  name: impeccable
+  version: 4.13.1
+  description: Design fluency for frontend development. 1 skill with 24 commands (/impeccable polish, /impeccable audit, /impeccable critique, etc.) and curated anti-pattern detection.
+  components: 1 skill dir(s), 0 command dir(s), 0 agent dir(s)
+skip    23 SKILL.md in hidden, template or test folders
+ok      .claude/skills/impeccable/SKILL.md -> impeccable
+1/1 skills discovered with their own description by grok 1.0.92

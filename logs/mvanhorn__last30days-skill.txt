@@ -1,0 +1,8 @@
+grok 1.0.92
+Plugin manifest is valid.
+  name: last30days
+  version: 4.9.0
+  description: Research any topic across Reddit, X, YouTube, TikTok, Instagram, Hacker News, Polymarket, GitHub, and 5+ more sources. AI agent scores by upvotes, likes, and real money - not editors.
+  components: 1 skill dir(s), 0 command dir(s), 0 agent dir(s)
+ok      skills/last30days/SKILL.md -> last30days
+1/1 skills discovered with their own description by grok 1.0.92

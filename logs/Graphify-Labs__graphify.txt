@@ -1,0 +1,9 @@
+grok 1.0.92
+Plugin manifest is valid.
+  name: graphify
+  version: 0.9.126
+  description: Turn any folder of code, docs, papers, images, or videos into a queryable knowledge graph with AST parsing, Leiden community detection, and local MCP tools.
+  components: 1 skill dir(s), 0 command dir(s), 0 agent dir(s), hooks, MCP servers
+ok      graphify/SKILL.md -> graphify
+FAIL    graphify: same skill name in graphify/SKILL.md, skills/graphify/SKILL.md; Grok loads both and /graphify is ambiguous
+0/1 skills discovered with their own description by grok 1.0.92

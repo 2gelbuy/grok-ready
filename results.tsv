@@ -1,0 +1,52 @@
+morluto/rea	error	0	0	FAIL    no SKILL.md outside hidden, template and test folders
+obra/superpowers	pass	15	15	
+DietrichGebert/ponytail	pass	6	6	
+anthropics/skills	marketplace	0	0	marketplace with 5 plugins
+Graphify-Labs/graphify	not_found	0	1	FAIL    graphify: same skill name in graphify/SKILL.md, skills/graphify/SKILL.md; Grok loads both and /graphify is ambig
+garrytan/gstack	not_found	0	70	FAIL    autoplan/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
+Leonxlnx/taste-skill	pass	1	1	
+addyosmani/agent-skills	pass	26	26	
+pbakaus/impeccable	pass	1	1	
+thedotmack/claude-mem	partial	4	34	FAIL    plugin/skills/babysit/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
+tt-a1i/archify	partial	4	6	FAIL    archify/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
+heygen-com/hyperframes	partial	9	16	FAIL    registry/blocks/canopy-part-title/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
+Egonex-AI/Understand-Anything	no_install	0	0	install failed: no plugins found in the source (no plugin.json or convention components)
+career-ops-hq/career-ops	partial	1	5	FAIL    plugins/apify/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
+mvanhorn/last30days-skill	pass	1	1	
+cathrynlavery/diagram-design	pass	1	1	
+blader/humanizer	pass	1	1	
+shanraisshan/claude-code-best-practice	error	0	0	FAIL    no SKILL.md outside hidden, template and test folders
+ayghri/i-have-adhd	pass	1	1	
+coreyhaines31/marketingskills	pass	53	53	
+emilkowalski/skills	pass	21	21	
+K-Dense-AI/scientific-agent-skills	pass	177	177	
+obsidianmd/obsidian-skills	subdir	7	7	installs with obsidianmd/obsidian-skills#plugins/obsidian; the root install ignores marketplace.json
+anthropics/claude-plugins-official	marketplace	0	0	marketplace with 316 plugins
+wshobson/agents	marketplace	0	0	marketplace with 93 plugins
+JCodesMore/ai-website-cloner-template	pass	1	1	
+alchaincyf/nuwa-skill	no_install	0	0	install failed: no plugins found in the source (no plugin.json or convention components)
+virgiliojr94/book-to-skill	no_install	0	0	install failed: no plugins found in the source (no plugin.json or convention components)
+elementalsouls/Claude-BugHunter	pass	85	85	
+mksglu/context-mode	pass	3	3	
+googleworkspace/cli	pass	95	95	
+alchaincyf/huashu-design	no_install	0	0	install failed: no plugins found in the source (no plugin.json or convention components)
+alirezarezvani/claude-skills	marketplace	0	0	marketplace with 121 plugins
+op7418/guizang-ppt-skill	no_install	0	0	install failed: no plugins found in the source (no plugin.json or convention components)
+phuryn/pm-skills	marketplace	0	0	marketplace with 9 plugins
+OthmanAdi/planning-with-files	pass	6	6	
+JimLiu/baoyu-skills	pass	22	22	
+titanwings/distilly	no_install	0	0	install failed: no plugins found in the source (no plugin.json or convention components)
+citrolabs/ego-lite	subdir	1	1	installs with citrolabs/ego-lite#plugins/ego; the root install ignores marketplace.json
+pascalorg/editor	pass	3	3	
+lemomo-ai/lemo-opuscar	pass	1	1	
+google/skills	marketplace	0	0	marketplace with 18 plugins
+google/elephant-goldfish-model	partial	8	9	FAIL    openai/skills/egm-in-chat/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
+Vincentwei1021/video-shotcraft	not_found	0	1	FAIL    SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
+latent-spaces/brag	pass	2	2	
+KKKKhazix/khazix-skills	not_found	0	6	FAIL    aihot/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
+teng-lin/notebooklm-py	no_install	0	0	install failed: no plugins found in the source (no plugin.json or convention components)
+wanshuiyin/Auto-claude-code-research-in-sleep	pass	87	87	
+microsoft/SkillOpt	no_install	0	0	install failed: no plugins found in the source (no plugin.json or convention components)
+wheresryan22/anatomy	not_found	0	1	FAIL    SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
+janestreet/agent_skills	no_install	0	0	install failed: no plugins found in the source (no plugin.json or convention components)
+benjitaylor/skills	no_install	0	0	install failed: no plugins found in the source (no plugin.json or convention components)

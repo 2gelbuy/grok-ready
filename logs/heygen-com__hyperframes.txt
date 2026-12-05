@@ -1,0 +1,24 @@
+grok 1.0.92
+Plugin manifest is valid.
+  name: hyperframes
+  version: 0.10.15
+  description: HyperFrames by HeyGen. Write HTML, render video. Compositions, GSAP and runtime adapter animations, captions, voiceovers, audio-reactive visuals, and website capture for HyperFrames.
+  components: 1 skill dir(s), 0 command dir(s), 0 agent dir(s)
+skip    13 SKILL.md in hidden, template or test folders
+FAIL    registry/blocks/canopy-part-title/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
+FAIL    registry/blocks/code-slice-hero/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
+FAIL    registry/blocks/cuboid-carousel/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
+ok      skills/figma/SKILL.md -> figma
+FAIL    registry/blocks/frost-sequence-camera-orbit/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
+FAIL    registry/blocks/glass-shard-title/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
+ok      skills/hyperframes/SKILL.md -> hyperframes
+ok      skills/hyperframes-cli/SKILL.md -> hyperframes-cli
+ok      skills/hyperframes-registry/SKILL.md -> hyperframes-registry
+ok      skills/media-use/SKILL.md -> media-use
+FAIL    registry/blocks/orbit-card/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
+ok      skills/remotion-to-hyperframes/SKILL.md -> remotion-to-hyperframes
+ok      skills/reverse-any-video/SKILL.md -> reverse-any-video
+ok      skills/slideshow/SKILL.md -> slideshow
+ok      skills/style-sampling/SKILL.md -> style-sampling
+FAIL    registry/blocks/wireframe-portal-title/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
+9/16 skills discovered with their own description by grok 1.0.92

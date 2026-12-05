@@ -1,0 +1,4 @@
+grok 1.0.92
+No plugin.json found. Grok discovers skills, agents, and hooks automatically from standard directories. A manifest is only needed for custom paths or metadata.
+ok      plugin/skills/lemo-opuscar/SKILL.md -> lemo-opuscar
+1/1 skills discovered with their own description by grok 1.0.92

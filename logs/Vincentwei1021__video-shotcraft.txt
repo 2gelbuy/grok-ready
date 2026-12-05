@@ -1,0 +1,3 @@
+grok 1.0.92
+FAIL    SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
+0/1 skills discovered with their own description by grok 1.0.92

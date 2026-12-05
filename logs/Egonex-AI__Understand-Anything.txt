@@ -1,0 +1,2 @@
+grok 1.0.92
+Error: install failed: no plugins found in the source (no plugin.json or convention components)

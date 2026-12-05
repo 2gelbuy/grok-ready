@@ -1,0 +1,11 @@
+grok 1.0.92
+Plugin manifest is valid.
+  name: context-mode
+  version: 2.2.7
+  description: Context window saver for 11 coding agents. Local and free: sandboxed code execution, FTS5 search, session continuity.
+  components: 1 skill dir(s), 0 command dir(s), 0 agent dir(s), hooks, MCP servers
+skip    1 SKILL.md in hidden, template or test folders
+ok      skills/ctx-doctor/SKILL.md -> ctx-doctor
+ok      skills/ctx-stats/SKILL.md -> ctx-stats
+ok      skills/ctx-upgrade/SKILL.md -> ctx-upgrade
+3/3 skills discovered with their own description by grok 1.0.92

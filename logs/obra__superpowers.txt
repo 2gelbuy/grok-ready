@@ -1,0 +1,22 @@
+grok 1.0.92
+Plugin manifest is valid.
+  name: superpowers
+  version: 7.0.2
+  description: Core skills library for Claude Code: TDD, debugging, collaboration patterns, and proven techniques
+  components: 1 skill dir(s), 0 command dir(s), 0 agent dir(s), hooks
+ok      skills/brainstorming/SKILL.md -> brainstorming
+ok      skills/diagnosing-superpowers/SKILL.md -> diagnosing-superpowers
+ok      skills/dispatching-parallel-agents/SKILL.md -> dispatching-parallel-agents
+ok      skills/executing-plans/SKILL.md -> executing-plans
+ok      skills/finishing-a-development-branch/SKILL.md -> finishing-a-development-branch
+ok      skills/receiving-code-review/SKILL.md -> receiving-code-review
+ok      skills/requesting-code-review/SKILL.md -> requesting-code-review
+ok      skills/subagent-driven-development/SKILL.md -> subagent-driven-development
+ok      skills/systematic-debugging/SKILL.md -> systematic-debugging
+ok      skills/test-driven-development/SKILL.md -> test-driven-development
+ok      skills/using-git-worktrees/SKILL.md -> using-git-worktrees
+ok      skills/using-superpowers/SKILL.md -> using-superpowers
+ok      skills/verification-before-completion/SKILL.md -> verification-before-completion
+ok      skills/writing-plans/SKILL.md -> writing-plans
+ok      skills/writing-skills/SKILL.md -> writing-skills
+15/15 skills discovered with their own description by grok 1.0.92

@@ -1,0 +1,20 @@
+# grok plugin install obsidianmd/obsidian-skills (root):
+grok 1.0.92
+No plugin.json found. Grok discovers skills, agents, and hooks automatically from standard directories. A manifest is only needed for custom paths or metadata.
+Error: install failed: no plugins found in the source (no plugin.json or convention components)
+
+# grok plugin install obsidianmd/obsidian-skills#plugins/obsidian:
+grok 1.0.92
+Plugin manifest is valid.
+  name: obsidian
+  version: 1.2.3
+  description: Work with local Obsidian vaults using the Obsidian CLI and skills for Markdown, Bases, Canvas, Sync and Publish, web extraction, and templates.
+  components: 1 skill dir(s), 0 command dir(s), 0 agent dir(s)
+ok      skills/defuddle/SKILL.md -> defuddle
+ok      skills/json-canvas/SKILL.md -> json-canvas
+ok      skills/knap/SKILL.md -> knap
+ok      skills/obsidian-bases/SKILL.md -> obsidian-bases
+ok      skills/obsidian-cli/SKILL.md -> obsidian-cli
+ok      skills/obsidian-headless/SKILL.md -> obsidian-headless
+ok      skills/obsidian-markdown/SKILL.md -> obsidian-markdown
+7/7 skills discovered with their own description by grok 1.0.92

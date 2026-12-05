@@ -1,0 +1,8 @@
+grok 1.0.92
+FAIL    archify/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
+FAIL    archify-pr/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
+ok      .agents/skills/archify-review/SKILL.md -> archify-review
+ok      .agents/skills/archify-tuning/SKILL.md -> archify-tuning
+ok      .agents/skills/simplify-codebase/SKILL.md -> simplify-codebase
+ok      .agents/skills/test-value/SKILL.md -> test-value
+4/6 skills discovered with their own description by grok 1.0.92

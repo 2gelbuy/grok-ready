@@ -1,0 +1,60 @@
+grok 1.0.92
+Plugin manifest is valid.
+  name: marketing-skills
+  version: 2.14.31
+  description: Marketing skills for AI agents — conversion optimization, copywriting, SEO, paid ads, ad creative, and growth
+  components: 1 skill dir(s), 0 command dir(s), 0 agent dir(s)
+ok      skills/ab-testing/SKILL.md -> ab-testing
+ok      skills/ad-creative/SKILL.md -> ad-creative
+ok      skills/ads/SKILL.md -> ads
+ok      skills/ai-seo/SKILL.md -> ai-seo
+ok      skills/analytics/SKILL.md -> analytics
+ok      skills/aso/SKILL.md -> aso
+ok      skills/attribution/SKILL.md -> attribution
+ok      skills/churn-prevention/SKILL.md -> churn-prevention
+ok      skills/co-marketing/SKILL.md -> co-marketing
+ok      skills/cold-email/SKILL.md -> cold-email
+ok      skills/community-marketing/SKILL.md -> community-marketing
+ok      skills/competitor-profiling/SKILL.md -> competitor-profiling
+ok      skills/competitors/SKILL.md -> competitors
+ok      skills/content-strategy/SKILL.md -> content-strategy
+ok      skills/conversion-tracking/SKILL.md -> conversion-tracking
+ok      skills/copy-editing/SKILL.md -> copy-editing
+ok      skills/copywriting/SKILL.md -> copywriting
+ok      skills/cro/SKILL.md -> cro
+ok      skills/customer-research/SKILL.md -> customer-research
+ok      skills/directory-submissions/SKILL.md -> directory-submissions
+ok      skills/emails/SKILL.md -> emails
+ok      skills/events/SKILL.md -> events
+ok      skills/free-tools/SKILL.md -> free-tools
+ok      skills/image/SKILL.md -> image
+ok      skills/influencer-marketing/SKILL.md -> influencer-marketing
+ok      skills/launch/SKILL.md -> launch
+ok      skills/lead-magnets/SKILL.md -> lead-magnets
+ok      skills/link-building/SKILL.md -> link-building
+ok      skills/marketing-council/SKILL.md -> marketing-council
+ok      skills/marketing-ideas/SKILL.md -> marketing-ideas
+ok      skills/marketing-loops/SKILL.md -> marketing-loops
+ok      skills/marketing-plan/SKILL.md -> marketing-plan
+ok      skills/marketing-psychology/SKILL.md -> marketing-psychology
+ok      skills/offers/SKILL.md -> offers
+ok      skills/onboarding/SKILL.md -> onboarding
+ok      skills/paywalls/SKILL.md -> paywalls
+ok      skills/popups/SKILL.md -> popups
+ok      skills/pricing/SKILL.md -> pricing
+ok      skills/product-marketing/SKILL.md -> product-marketing
+ok      skills/programmatic-seo/SKILL.md -> programmatic-seo
+ok      skills/prospecting/SKILL.md -> prospecting
+ok      skills/public-relations/SKILL.md -> public-relations
+ok      skills/referrals/SKILL.md -> referrals
+ok      skills/reverse-engineer-marketing/SKILL.md -> reverse-engineer-marketing
+ok      skills/revops/SKILL.md -> revops
+ok      skills/sales-enablement/SKILL.md -> sales-enablement
+ok      skills/schema/SKILL.md -> schema
+ok      skills/seo-audit/SKILL.md -> seo-audit
+ok      skills/signup/SKILL.md -> signup
+ok      skills/site-architecture/SKILL.md -> site-architecture
+ok      skills/sms/SKILL.md -> sms
+ok      skills/social/SKILL.md -> social
+ok      skills/video/SKILL.md -> video
+53/53 skills discovered with their own description by grok 1.0.92

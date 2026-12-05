@@ -1,0 +1,12 @@
+grok 1.0.92
+Plugin manifest is valid.
+  name: ponytail
+  components: 1 skill dir(s), 1 command dir(s), 0 agent dir(s)
+skip    6 SKILL.md in hidden, template or test folders
+ok      skills/ponytail/SKILL.md -> ponytail
+ok      skills/ponytail-audit/SKILL.md -> ponytail-audit
+ok      skills/ponytail-debt/SKILL.md -> ponytail-debt
+ok      skills/ponytail-gain/SKILL.md -> ponytail-gain
+ok      skills/ponytail-help/SKILL.md -> ponytail-help
+ok      skills/ponytail-review/SKILL.md -> ponytail-review
+6/6 skills discovered with their own description by grok 1.0.92

@@ -1,0 +1,26 @@
+grok 1.0.92
+No plugin.json found. Grok discovers skills, agents, and hooks automatically from standard directories. A manifest is only needed for custom paths or metadata.
+skip    1 SKILL.md in hidden, template or test folders
+ok      skills/baoyu-article-illustrator/SKILL.md -> baoyu-article-illustrator
+ok      skills/baoyu-comic/SKILL.md -> baoyu-comic
+ok      skills/baoyu-compress-image/SKILL.md -> baoyu-compress-image
+ok      skills/baoyu-cover-image/SKILL.md -> baoyu-cover-image
+ok      skills/baoyu-danger-gemini-web/SKILL.md -> baoyu-danger-gemini-web
+ok      skills/baoyu-danger-x-to-markdown/SKILL.md -> baoyu-danger-x-to-markdown
+ok      skills/baoyu-diagram/SKILL.md -> baoyu-diagram
+ok      skills/baoyu-electron-extract/SKILL.md -> baoyu-electron-extract
+ok      skills/baoyu-format-markdown/SKILL.md -> baoyu-format-markdown
+ok      skills/baoyu-image-gen/SKILL.md -> baoyu-image-gen
+ok      skills/baoyu-infographic/SKILL.md -> baoyu-infographic
+ok      skills/baoyu-markdown-to-html/SKILL.md -> baoyu-markdown-to-html
+ok      skills/baoyu-podcast-summary/SKILL.md -> baoyu-podcast-summary
+ok      skills/baoyu-post-to-wechat/SKILL.md -> baoyu-post-to-wechat
+ok      skills/baoyu-post-to-weibo/SKILL.md -> baoyu-post-to-weibo
+ok      skills/baoyu-post-to-x/SKILL.md -> baoyu-post-to-x
+ok      skills/baoyu-slide-deck/SKILL.md -> baoyu-slide-deck
+ok      skills/baoyu-translate/SKILL.md -> baoyu-translate
+ok      skills/baoyu-url-to-markdown/SKILL.md -> baoyu-url-to-markdown
+ok      skills/baoyu-wechat-summary/SKILL.md -> baoyu-wechat-summary
+ok      skills/baoyu-xhs-images/SKILL.md -> baoyu-xhs-images
+ok      skills/baoyu-youtube-transcript/SKILL.md -> baoyu-youtube-transcript
+22/22 skills discovered with their own description by grok 1.0.92

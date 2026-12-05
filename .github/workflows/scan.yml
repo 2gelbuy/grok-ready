@@ -1,0 +1,35 @@
+name: weekly scan
+on:
+  schedule:
+    - cron: "0 6 * * 1"
+  workflow_dispatch:
+permissions:
+  contents: write
+concurrency: scan
+jobs:
+  scan:
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - uses: actions/checkout@v4
+      - name: Install Grok Build
+        run: |
+          curl -fsSL https://x.ai/cli/install.sh | bash
+          echo "$HOME/.grok/bin" >> "$GITHUB_PATH"
+      - name: Get grok-skills-check
+        run: git clone -q --depth 1 --branch v1.2.0 https://github.com/2gelbuy/grok-skills-check .check
+      - name: Star counts
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: ./stars.sh
+      - name: Scan
+        run: ./scan.sh
+      - name: Render README
+        run: ./render.py
+      - name: Commit
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add README.md results.tsv stars.tsv logs
+          git diff --cached --quiet || git commit -m "Weekly scan $(date -u +%F)"
+          git push
