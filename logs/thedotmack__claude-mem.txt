@@ -1,7 +1,7 @@
 grok 1.0.104
 Plugin manifest is valid.
   name: claude-mem
-  version: 17.2.4
+  version: 17.2.5
   description: Persistent memory for coding agents. Cursor and Grok Bot install independently; worker and observer can be local or remote.
   components: 1 skill dir(s), 0 command dir(s), 0 agent dir(s), MCP servers
 skip    3 SKILL.md in hidden, template or test folders

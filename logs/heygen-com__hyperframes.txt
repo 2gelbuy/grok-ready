@@ -1,7 +1,7 @@
 grok 1.0.104
 Plugin manifest is valid.
   name: hyperframes
-  version: 0.10.15
+  version: 0.10.21
   description: HyperFrames by HeyGen. Write HTML, render video. Compositions, GSAP and runtime adapter animations, captions, voiceovers, audio-reactive visuals, and website capture for HyperFrames.
   components: 1 skill dir(s), 0 command dir(s), 0 agent dir(s)
 skip    13 SKILL.md in hidden, template or test folders

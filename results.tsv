@@ -3,7 +3,7 @@ obra/superpowers	pass	15	15
 DietrichGebert/ponytail	pass	6	6	
 anthropics/skills	marketplace	0	0	marketplace with 5 plugins
 Graphify-Labs/graphify	pass	1	1	
-garrytan/gstack	not_found	0	70	FAIL    autoplan/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
+garrytan/gstack	not_found	0	72	FAIL    autoplan/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
 Leonxlnx/taste-skill	pass	1	1	
 addyosmani/agent-skills	pass	26	26	
 pbakaus/impeccable	pass	1	1	
@@ -33,13 +33,13 @@ alchaincyf/huashu-design	no_install	0	0	install failed: no plugins found in the 
 alirezarezvani/claude-skills	marketplace	0	0	marketplace with 121 plugins
 op7418/guizang-ppt-skill	no_install	0	0	install failed: no plugins found in the source (no plugin.json or convention components)
 phuryn/pm-skills	marketplace	0	0	marketplace with 9 plugins
-OthmanAdi/planning-with-files	pass	6	6	
+OthmanAdi/planning-with-files	partial	6	7	FAIL    secure-planning/skill/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
 JimLiu/baoyu-skills	pass	22	22	
 titanwings/distilly	no_install	0	0	install failed: no plugins found in the source (no plugin.json or convention components)
 citrolabs/ego-lite	subdir	1	1	installs with citrolabs/ego-lite#plugins/ego; the root install ignores marketplace.json
 pascalorg/editor	pass	3	3	
 lemomo-ai/lemo-opuscar	pass	1	1	
-google/skills	marketplace	0	0	marketplace with 18 plugins
+google/skills	marketplace	0	0	marketplace with 19 plugins
 google/elephant-goldfish-model	partial	8	9	FAIL    openai/skills/egm-in-chat/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
 Vincentwei1021/video-shotcraft	not_found	0	1	FAIL    SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
 latent-spaces/brag	pass	2	2	
