@@ -1,10 +1,11 @@
-grok 1.0.104
+grok 1.0.112
 Plugin manifest is valid.
   name: hyperframes
-  version: 0.10.21
+  version: 0.10.44
   description: HyperFrames by HeyGen. Write HTML, render video. Compositions, GSAP and runtime adapter animations, captions, voiceovers, audio-reactive visuals, and website capture for HyperFrames.
   components: 1 skill dir(s), 0 command dir(s), 0 agent dir(s)
 skip    13 SKILL.md in hidden, template or test folders
+ok      skills/community/agent-wrapped/SKILL.md -> agent-wrapped
 FAIL    registry/blocks/canopy-part-title/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
 FAIL    registry/blocks/code-slice-hero/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
 FAIL    registry/blocks/cuboid-carousel/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
@@ -21,4 +22,4 @@ ok      skills/reverse-any-video/SKILL.md -> reverse-any-video
 ok      skills/slideshow/SKILL.md -> slideshow
 ok      skills/style-sampling/SKILL.md -> style-sampling
 FAIL    registry/blocks/wireframe-portal-title/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
-9/16 skills discovered with their own description by grok 1.0.104
+10/17 skills discovered with their own description by grok 1.0.112

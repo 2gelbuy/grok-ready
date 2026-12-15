@@ -1,4 +1,4 @@
-grok 1.0.104
+grok 1.0.112
 Plugin manifest is valid.
   name: career-ops
   version: 1.41.0
@@ -6,4 +6,4 @@ Plugin manifest is valid.
   components: 1 skill dir(s), 0 command dir(s), 0 agent dir(s), hooks
 skip    6 SKILL.md in hidden, template or test folders
 ok      .agents/skills/career-ops/SKILL.md -> career-ops
-1/1 skills discovered with their own description by grok 1.0.104
+1/1 skills discovered with their own description by grok 1.0.112

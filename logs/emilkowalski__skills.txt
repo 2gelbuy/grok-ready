@@ -1,6 +1,7 @@
-grok 1.0.104
+grok 1.0.112
 Plugin manifest is valid.
   name: emil
+  version: 1.0.0
   description: Skills for designers and engineers to build better user interfaces: animation, motion, gestures, polish, and design review.
   components: 1 skill dir(s), 0 command dir(s), 0 agent dir(s)
 ok      skills/animate/SKILL.md -> animate
@@ -17,6 +18,7 @@ ok      skills/find-animation-opportunities/SKILL.md -> find-animation-opportuni
 ok      skills/fix-layout-shift/SKILL.md -> fix-layout-shift
 ok      skills/gestures/SKILL.md -> gestures
 ok      skills/improve-animations/SKILL.md -> improve-animations
+ok      skills/interrupt-ui/SKILL.md -> interrupt-ui
 ok      skills/learn-taste/SKILL.md -> learn-taste
 ok      skills/mobile-native/SKILL.md -> mobile-native
 ok      skills/pick-ui-library/SKILL.md -> pick-ui-library
@@ -24,4 +26,4 @@ ok      skills/prototype/SKILL.md -> prototype
 ok      skills/remove-animations/SKILL.md -> remove-animations
 ok      skills/review-animations/SKILL.md -> review-animations
 ok      skills/write-swift/SKILL.md -> write-swift
-21/21 skills discovered with their own description by grok 1.0.104
+22/22 skills discovered with their own description by grok 1.0.112

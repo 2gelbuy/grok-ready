@@ -1,7 +1,7 @@
-grok 1.0.104
+grok 1.0.112
 Plugin manifest is valid.
   name: marketing-skills
-  version: 2.14.47
+  version: 2.14.63
   description: Marketing skills for AI agents — conversion optimization, copywriting, SEO, paid ads, ad creative, and growth
   components: 1 skill dir(s), 0 command dir(s), 0 agent dir(s)
 ok      skills/ab-testing/SKILL.md -> ab-testing
@@ -57,4 +57,4 @@ ok      skills/site-architecture/SKILL.md -> site-architecture
 ok      skills/sms/SKILL.md -> sms
 ok      skills/social/SKILL.md -> social
 ok      skills/video/SKILL.md -> video
-53/53 skills discovered with their own description by grok 1.0.104
+53/53 skills discovered with their own description by grok 1.0.112
