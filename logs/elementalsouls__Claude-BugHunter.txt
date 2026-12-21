@@ -1,8 +1,8 @@
-grok 1.0.112
+grok 1.0.116
 Plugin manifest is valid.
   name: claude-bughunter
-  version: 2.1.0
-  description: 85-skill bug-hunting & external red-team bundle for Claude Code — 58 hunt-* web/vuln-class + framework skills, enterprise platform attack chains (M365/Entra, Okta, SharePoint, vCenter, SSL-VPN, APK/iOS), recon/OSINT, reporting & validation gates, and Burp MCP integration. Skills auto-load by topic; 16 slash commands included.
+  version: 2.1.1
+  description: 88-skill bug-hunting & external red-team bundle for Claude Code — 59 hunt-* web/vuln-class + framework skills, enterprise platform attack chains (M365/Entra, Okta, SharePoint, vCenter, SSL-VPN, APK/iOS), recon/OSINT, reporting & validation gates, and Burp MCP integration. Skills auto-load by topic; 17 slash commands included.
   components: 1 skill dir(s), 1 command dir(s), 0 agent dir(s), MCP servers
 ok      skills/apk-redteam-pipeline/SKILL.md -> apk-redteam-pipeline
 ok      skills/bb-local-toolkit/SKILL.md -> bb-local-toolkit
@@ -13,6 +13,8 @@ ok      skills/cloud-iam-deep/SKILL.md -> cloud-iam-deep
 ok      skills/enterprise-vpn-attack/SKILL.md -> enterprise-vpn-attack
 ok      skills/evidence-hygiene/SKILL.md -> evidence-hygiene
 ok      skills/exploit-completion/SKILL.md -> exploit-completion
+ok      skills/exploit-research/SKILL.md -> exploit-research
+ok      skills/grill-me/SKILL.md -> grill-me
 ok      skills/hunt-api-misconfig/SKILL.md -> hunt-api-misconfig
 ok      skills/hunt-aspnet/SKILL.md -> hunt-aspnet
 ok      skills/hunt-ato/SKILL.md -> hunt-ato
@@ -25,6 +27,7 @@ ok      skills/hunt-cicd/SKILL.md -> hunt-cicd
 ok      skills/hunt-clickjacking/SKILL.md -> hunt-clickjacking
 ok      skills/hunt-cloud-misconfig/SKILL.md -> hunt-cloud-misconfig
 ok      skills/hunt-cors/SKILL.md -> hunt-cors
+ok      skills/hunt-crypto/SKILL.md -> hunt-crypto
 ok      skills/hunt-csrf/SKILL.md -> hunt-csrf
 ok      skills/hunt-deserialization/SKILL.md -> hunt-deserialization
 ok      skills/hunt-dispatch/SKILL.md -> hunt-dispatch
@@ -89,4 +92,4 @@ ok      skills/triage-validation/SKILL.md -> triage-validation
 ok      skills/vmware-vcenter-attack/SKILL.md -> vmware-vcenter-attack
 ok      skills/web2-recon/SKILL.md -> web2-recon
 ok      skills/web3-audit/SKILL.md -> web3-audit
-85/85 skills discovered with their own description by grok 1.0.112
+88/88 skills discovered with their own description by grok 1.0.116

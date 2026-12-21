@@ -1,8 +1,8 @@
 # grok plugin install Egonex-AI/Understand-Anything (root):
-grok 1.0.112
+grok 1.0.116
 Plugin manifest is valid.
   name: understand-anything
-  version: 2.9.9
+  version: 2.10.8
   description: AI-powered codebase understanding — analyze, visualize, and explain any project
   components: 0 skill dir(s), 0 command dir(s), 0 agent dir(s)
 FAIL    understand-anything-plugin/skills/understand/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
@@ -14,13 +14,14 @@ FAIL    understand-anything-plugin/skills/understand-explain/SKILL.md: not disco
 FAIL    understand-anything-plugin/skills/understand-figma/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
 FAIL    understand-anything-plugin/skills/understand-knowledge/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
 FAIL    understand-anything-plugin/skills/understand-onboard/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
-0/9 skills discovered with their own description by grok 1.0.112
+FAIL    understand-anything-plugin/skills/understand-publish/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
+0/10 skills discovered with their own description by grok 1.0.116
 
 # grok plugin install Egonex-AI/Understand-Anything#understand-anything-plugin:
-grok 1.0.112
+grok 1.0.116
 Plugin manifest is valid.
   name: understand-anything
-  version: 2.9.9
+  version: 2.10.8
   description: AI-powered codebase understanding — analyze, visualize, and explain any project
   components: 1 skill dir(s), 0 command dir(s), 1 agent dir(s), hooks
 ok      skills/understand/SKILL.md -> understand
@@ -32,4 +33,5 @@ ok      skills/understand-explain/SKILL.md -> understand-explain
 ok      skills/understand-figma/SKILL.md -> understand-figma
 ok      skills/understand-knowledge/SKILL.md -> understand-knowledge
 ok      skills/understand-onboard/SKILL.md -> understand-onboard
-9/9 skills discovered with their own description by grok 1.0.112
+ok      skills/understand-publish/SKILL.md -> understand-publish
+10/10 skills discovered with their own description by grok 1.0.116

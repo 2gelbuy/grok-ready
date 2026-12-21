@@ -1,4 +1,4 @@
-grok 1.0.112
+grok 1.0.116
 Plugin manifest is valid.
   name: ponytail
   components: 1 skill dir(s), 1 command dir(s), 0 agent dir(s)
@@ -10,4 +10,4 @@ ok      skills/ponytail-gain/SKILL.md -> ponytail-gain
 ok      skills/ponytail-help/SKILL.md -> ponytail-help
 ok      skills/ponytail-review/SKILL.md -> ponytail-review
 ok      skills/ponytail-task-to-pr/SKILL.md -> ponytail-task-to-pr
-7/7 skills discovered with their own description by grok 1.0.112
+7/7 skills discovered with their own description by grok 1.0.116

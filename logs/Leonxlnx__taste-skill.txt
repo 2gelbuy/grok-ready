@@ -1,4 +1,24 @@
-grok 1.0.112
-No plugin.json found. Grok discovers skills, agents, and hooks automatically from standard directories. A manifest is only needed for custom paths or metadata.
+grok 1.0.116
+Plugin manifest is valid.
+  name: taste-skill
+  version: 2.6.0
+  description: Taste Skill 2.6 helps agents design and review original websites, landing pages, portfolios and working web dashboards. It gives one design experiment drawn from the brief, then checks the result in a local browser. Existing kit builds retain their full workflow.
+  components: 2 skill dir(s), 0 command dir(s), 0 agent dir(s)
 ok      skills/taste-skill/SKILL.md -> design-taste-frontend
-1/1 skills discovered with their own description by grok 1.0.112
+ok      skills/taste-skill/subskills/brand-mark/SKILL.md -> taste-brand-mark
+ok      skills/taste-copywriting/SKILL.md -> taste-copywriting
+ok      skills/taste-skill/subskills/data-picture/SKILL.md -> taste-data-picture
+ok      skills/taste-skill/subskills/illustrate/SKILL.md -> taste-illustrate
+ok      skills/taste-skill/subskills/image-direction/SKILL.md -> taste-image-direction
+ok      skills/taste-skill/subskills/mascot/SKILL.md -> taste-mascot
+ok      skills/taste-skill/subskills/character/SKILL.md -> taste-style-character
+ok      skills/taste-skill/subskills/index/SKILL.md -> taste-style-index
+ok      skills/taste-skill/subskills/objects/SKILL.md -> taste-style-objects
+ok      skills/taste-skill/subskills/operations/SKILL.md -> taste-style-operations
+ok      skills/taste-skill/subskills/photographic/SKILL.md -> taste-style-photographic
+ok      skills/taste-skill/subskills/print/SKILL.md -> taste-style-print
+ok      skills/taste-skill/subskills/signal/SKILL.md -> taste-style-signal
+ok      skills/taste-skill/subskills/space/SKILL.md -> taste-style-space
+ok      skills/taste-skill/subskills/type/SKILL.md -> taste-style-type
+ok      skills/taste-skill/subskills/workspace/SKILL.md -> taste-style-workspace
+17/17 skills discovered with their own description by grok 1.0.116

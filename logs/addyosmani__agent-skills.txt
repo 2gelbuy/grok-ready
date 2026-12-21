@@ -1,7 +1,7 @@
-grok 1.0.112
+grok 1.0.116
 Plugin manifest is valid.
   name: agent-skills
-  version: 0.6.19
+  version: 0.6.20
   description: Production-grade engineering skills for AI coding agents covering the full software development lifecycle from spec to ship.
   components: 1 skill dir(s), 1 command dir(s), 1 agent dir(s)
 ok      skills/accessibility-engineering/SKILL.md -> accessibility-engineering
@@ -30,4 +30,4 @@ ok      skills/source-driven-development/SKILL.md -> source-driven-development
 ok      skills/spec-driven-development/SKILL.md -> spec-driven-development
 ok      skills/test-driven-development/SKILL.md -> test-driven-development
 ok      skills/using-agent-skills/SKILL.md -> using-agent-skills
-26/26 skills discovered with their own description by grok 1.0.112
+26/26 skills discovered with their own description by grok 1.0.116

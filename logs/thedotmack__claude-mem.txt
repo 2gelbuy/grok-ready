@@ -1,11 +1,11 @@
-grok 1.0.112
+grok 1.0.116
 Plugin manifest is valid.
   name: claude-mem
-  version: 17.7.0
+  version: 17.18.0
   description: Persistent memory for coding agents. Cursor and Grok Bot install independently; worker and observer can be local or remote.
   components: 1 skill dir(s), 0 command dir(s), 0 agent dir(s), MCP servers
 skip    3 SKILL.md in hidden, template or test folders
-FAIL    plugin/skills/2026/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
+ok      claude-mem-grok-bot/skills/2026/SKILL.md -> 2026
 ok      claude-mem-grok-bot/skills/agent-cost-report/SKILL.md -> agent-cost-report
 FAIL    plugin/skills/babysit/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
 FAIL    plugin/skills/backup-setup/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
@@ -18,6 +18,7 @@ FAIL    plugin/skills/cloud-sync/SKILL.md: not discovered by Grok Build (check t
 FAIL    plugin/skills/codex-setup/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
 FAIL    plugin/skills/design-is/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
 FAIL    openclaw/skills/do/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
+FAIL    plugin/skills/gbrain/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
 FAIL    plugin/skills/handoff/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
 ok      claude-mem-grok-bot/skills/host-observer/SKILL.md -> host-observer
 FAIL    plugin/skills/how-it-works/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
@@ -26,6 +27,7 @@ FAIL    plugin/skills/learn-codebase/SKILL.md: not discovered by Grok Build (che
 FAIL    openclaw/skills/make-plan/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
 ok      claude-mem-grok-bot/skills/mem-search/SKILL.md -> mem-search
 FAIL    cowork/skills/mem-setup/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
+FAIL    integrations/goose-plugin/skills/memory/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
 FAIL    plugin/skills/mode-creator/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
 FAIL    plugin/skills/oh-my-issues/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
 FAIL    openclaw/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
@@ -42,4 +44,4 @@ FAIL    plugin/skills/version-bump/SKILL.md: not discovered by Grok Build (check
 FAIL    plugin/skills/weekly-digests/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
 FAIL    plugin/skills/what-the/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
 FAIL    plugin/skills/wowerpoint/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
-4/37 skills discovered with their own description by grok 1.0.112
+5/39 skills discovered with their own description by grok 1.0.116
