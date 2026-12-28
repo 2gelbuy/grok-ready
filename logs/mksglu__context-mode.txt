@@ -1,7 +1,7 @@
 grok 1.0.116
 Plugin manifest is valid.
   name: context-mode
-  version: 2.2.23
+  version: 2.2.25
   description: Context window saver for 11 coding agents. Local and free: sandboxed code execution, FTS5 search, session continuity.
   components: 1 skill dir(s), 0 command dir(s), 0 agent dir(s), hooks
 skip    1 SKILL.md in hidden, template or test folders

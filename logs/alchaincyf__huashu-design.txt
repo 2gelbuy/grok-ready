@@ -1,2 +1,7 @@
 grok 1.0.116
-Error: install failed: no plugins found in the source (no plugin.json or convention components)
+Plugin manifest is valid.
+  name: huashu-design
+  description: HTML-native design skill: prototypes, slides, animations, infographics and design reviews
+  components: 1 skill dir(s), 0 command dir(s), 0 agent dir(s)
+ok      SKILL.md -> huashu-design
+1/1 skills discovered with their own description by grok 1.0.116

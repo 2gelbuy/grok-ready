@@ -1,12 +1,10 @@
 grok 1.0.116
 Plugin manifest is valid.
   name: emil
-  version: 1.0.0
+  version: 2.0.0
   description: Skills for designers and engineers to build better user interfaces: animation, motion, gestures, polish, and design review.
   components: 1 skill dir(s), 0 command dir(s), 0 agent dir(s)
-ok      skills/animate/SKILL.md -> animate
 ok      skills/animate-expo/SKILL.md -> animate-expo
-ok      skills/animation-performance/SKILL.md -> animation-performance
 ok      skills/animation-vocabulary/SKILL.md -> animation-vocabulary
 ok      skills/apple-design/SKILL.md -> apple-design
 ok      skills/ask-emil/SKILL.md -> ask-emil
@@ -14,17 +12,13 @@ ok      skills/ask-sonner/SKILL.md -> ask-sonner
 ok      skills/break-ui/SKILL.md -> break-ui
 ok      skills/choreograph/SKILL.md -> choreograph
 ok      skills/emil-design-eng/SKILL.md -> emil-design-eng
-ok      skills/find-animation-opportunities/SKILL.md -> find-animation-opportunities
 ok      skills/fix-layout-shift/SKILL.md -> fix-layout-shift
 ok      skills/gestures/SKILL.md -> gestures
 ok      skills/improve-animations/SKILL.md -> improve-animations
-ok      skills/interrupt-ui/SKILL.md -> interrupt-ui
 ok      skills/learn-taste/SKILL.md -> learn-taste
 ok      skills/mobile-native/SKILL.md -> mobile-native
 ok      skills/pick-ui-library/SKILL.md -> pick-ui-library
 ok      skills/prototype/SKILL.md -> prototype
-ok      skills/remove-animations/SKILL.md -> remove-animations
-ok      skills/review-animations/SKILL.md -> review-animations
 ok      skills/ui-research/SKILL.md -> ui-research
 ok      skills/write-swift/SKILL.md -> write-swift
-23/23 skills discovered with their own description by grok 1.0.116
+17/17 skills discovered with their own description by grok 1.0.116

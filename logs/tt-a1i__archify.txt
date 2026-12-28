@@ -1,8 +1,10 @@
 grok 1.0.116
-FAIL    archify/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
-FAIL    archify-pr/SKILL.md: not discovered by Grok Build (check the frontmatter YAML)
-ok      .agents/skills/archify-review/SKILL.md -> archify-review
-ok      .agents/skills/archify-tuning/SKILL.md -> archify-tuning
-ok      .agents/skills/simplify-codebase/SKILL.md -> simplify-codebase
-ok      .agents/skills/test-value/SKILL.md -> test-value
-4/6 skills discovered with their own description by grok 1.0.116
+Plugin manifest is valid.
+  name: archify
+  version: 3.5.0
+  description: Local-first architecture, workflow, sequence, data-flow, lifecycle, ERD, class, tree, timeline, waterfall, explainer, and PR-diff diagrams with standalone HTML, SVG/Excalidraw/WebM/PPTX export, and repository code analysis.
+  components: 2 skill dir(s), 0 command dir(s), 0 agent dir(s)
+skip    4 SKILL.md in hidden, template or test folders
+ok      archify/SKILL.md -> archify
+ok      archify-pr/SKILL.md -> archify-pr
+2/2 skills discovered with their own description by grok 1.0.116
